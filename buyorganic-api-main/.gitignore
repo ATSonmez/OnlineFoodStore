@@ -1,0 +1,18 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+myenv
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment files (NEVER commit — contains secrets)
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
